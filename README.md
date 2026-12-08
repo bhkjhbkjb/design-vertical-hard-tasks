@@ -1,43 +1,31 @@
-# design-vertical-hard-tasks · 中文垂直领域高难度 Agent 评测任务设计
+# 中文垂直领域 Agent 评测任务设计
 
-> 从专家真实工作问题设计/修订高难度 Agent 标注任务，含题库与专家语料引用。
+把专家真实工作中有难度的任务整理成六字段评测题，给出可核验的附件、来源和后续交互思路。
 
-用于从专家的真实专业工作问题中，设计或修订中文垂直领域高难度 Agent 评测（标注）任务。强制主动证据检索、九值主分类法、六字段输出（题目 / 一级目录 / 二级目录 / 相关附件 / 附件来源 / 后续交互思路）。内置通过题库（passed-prompt-library）与 Moment Research 专家实战语料索引。
+![六字段评测任务卡片，展示从真实工作场景和证据到人工审核的流程](assets/readme/hero.svg)
 
-## 📦 包含的 Skills
+## 怎样形成一份任务
 
-### `design-vertical-hard-tasks`
-Design or revise Chinese vertical-domain high-difficulty Agent annotation tasks from experts' real professional work problems, with mandatory active evidence research, a controlled nine-value primary taxonomy, and a six-field output. 判断任务处于 DRAFT / READY / BLOCKED 状态。
+先确认真实工作场景，再核验完成任务所需的证据和附件。按定义选择领域分类，填入六字段任务记录。根据证据和确认进度标记状态。
 
+| 状态 | 含义 |
+| --- | --- |
+| `DRAFT` | 已有可讨论的设计，仍需确认场景或核验材料。 |
+| `READY` | 专家确认了真实场景，材料通过核验，可以提交人工审核。 |
+| `BLOCKED` | 缺少不可替代的材料，或场景真实性无法支撑题目。 |
 
+[任务记录模板](design-vertical-hard-tasks/assets/task-record.template.json) · [任务记录字段](design-vertical-hard-tasks/references/task-record-schema.md) · [领域分类法](design-vertical-hard-tasks/references/taxonomy.md) · [来源核验](design-vertical-hard-tasks/references/source-verification.md)
 
-## 🚀 安装与使用
+## 使用方式
 
-这些 skills 面向 [WorkBuddy](https://www.codebuddy.cn) 的 skill 体系（亦兼容 Claude Code / Codex 等同类 skill 目录）。
-
-```bash
+```sh
 git clone https://github.com/bhkjhbkjb/design-vertical-hard-tasks.git
-# 把需要的 skill 文件夹复制到你的 skills 目录
-cp -r design-vertical-hard-tasks/<skill-name> ~/.workbuddy/skills/
 ```
 
-在 WorkBuddy 中直接以 skill 名称触发即可（如输入 `/<skill-name>` 或自然语言描述）。
+将仓库内含 [`SKILL.md`](design-vertical-hard-tasks/SKILL.md) 的 `design-vertical-hard-tasks/` 文件夹加入你的 Agent Skills 目录。
 
-## 📂 目录结构
-
-```
-design-vertical-hard-tasks/
-├── SKILL.md
-├── agents/openai.yaml
-├── assets/            (task-design-card / task-record 模板)
-├── references/        (题库 / 语料索引 / 审核规则 / 分类法等)
-└── scripts/           (校验与清单构建脚本)
-```
-
-## 🔒 安全说明
-
-本仓库已去除敏感信息（服务器 IP、API 密钥、内部地址等），相关位置以占位符（如 `<DEPLOY_SERVER_IP>`、`<MOMENT_RESEARCH_HOST>`）标注，请按你自己的运行环境替换。
+> 把这项专家工作整理成六字段评测任务初稿，列出交付物、需要核验的附件，以及仍待专家确认的问题。
 
 ---
 
-*由 **Hreed** 维护 · 欢迎 Star / 提 Issue*
+由 **Hreed** 维护。

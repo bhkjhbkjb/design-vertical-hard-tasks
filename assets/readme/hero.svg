@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title description">
+  <title id="title">中文垂直领域 Agent 评测任务设计</title>
+  <desc id="description">以六字段任务卡整理真实工作、专业证据和审核状态。</desc>
+  <rect x="0" y="0" width="1200" height="390" rx="18" fill="#F0F2FC" stroke="none" stroke-width="2"/>
+  <path d="M54 40H1146M54 347H1146" fill="none" stroke="#C6CDE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="60" y="111" fill="#414D7E" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="33" font-weight="600" text-anchor="start" >中文垂直领域</text>
+  <text x="57" y="203" fill="#18264C" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="70" font-weight="700" text-anchor="start" >评测任务设计</text>
+  <text x="61" y="275" fill="#414D7E" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="500" text-anchor="start" >从真实工作到六字段任务</text>
+  <rect x="692" y="72" width="431" height="238" rx="12" fill="#FFFFFF" stroke="#ACB7D9" stroke-width="2"/>
+  <path d="M714 134H1101M714 190H1101M714 246H1101M904 134V286" fill="none" stroke="#D1D7EA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="719" y="115" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" text-anchor="start" >任务记录</text>
+  <text x="720" y="170" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >题目</text>
+  <text x="928" y="170" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >一级目录</text>
+  <text x="720" y="225" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >二级目录</text>
+  <text x="928" y="225" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >相关附件</text>
+  <text x="720" y="280" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >附件来源</text>
+  <text x="928" y="280" fill="#25375F" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="500" text-anchor="start" >交互思路</text>
+</svg>
